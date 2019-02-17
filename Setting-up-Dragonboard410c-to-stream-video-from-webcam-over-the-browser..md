@@ -8,32 +8,32 @@ In order to stream the video from a usb webcam to your local network, follow the
 
 In the ~/.motion/motion.conf file, use the following configs:
 
-`stream_port 8081
+`stream_port 8081`
 
-stream_localhost off
+`stream_localhost off`
 
-stream_auth_method 0
+`stream_auth_method 0`
 
-stream_maxrate 100
+`stream_maxrate 100`
 
-stream_preview_scale 100
+`stream_preview_scale 100`
 
-stream_preview_method 4
+`stream_preview_method 4`
 
-stream_quality 50
+`stream_quality 50`
 
-height 480
+`height 480`
 
-width 640
+`width 640`
 
-videodevice /dev/video2
+`videodevice /dev/video2`
 
-picture_output off
+`picture_output off`
 
-snapshot_interval 0
+`snapshot_interval 0`
 
-picture_filename %q
-`
+`picture_filename %q`
+
 For more information, visit the motion project's webpage:
 [https://motion-project.github.io/](https://motion-project.github.io/)
 
